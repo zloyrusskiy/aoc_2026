@@ -1,0 +1,23 @@
+[package]
+name = "aoc_2026"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "aoc"
+
+# Days live in src/bin/dayNN.rs and are picked up automatically.
+[[bin]]
+name = "new-day"
+path = "tools/new_day.rs"
+
+[profile.release]
+# An overflow would otherwise silently produce a wrong answer.
+overflow-checks = true
+
+[profile.profiling]
+inherits = "release"
+debug = true
+
+[dependencies]
+itertools = "0.15.0"

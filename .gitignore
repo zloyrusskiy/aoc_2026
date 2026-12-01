@@ -1,0 +1,6 @@
+/target
+.idea
+tmp/
+
+# personal puzzle inputs: AoC asks not to publish them
+inputs/*/input.txt

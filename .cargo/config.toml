@@ -1,0 +1,6 @@
+[alias]
+# cargo new-day 1            -> src/bin/day01.rs + inputs/day01/{example,input}.txt
+new-day = "run --quiet --bin new-day --"
+# cargo solve day01          -> runs on inputs/day01/input.txt
+# cargo solve day01 example  -> runs on inputs/day01/example.txt
+solve = "run --quiet --release --bin"
